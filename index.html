@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屿缘尽 | 个人主页</title>
+    <style>
+        /* --- 全局基础样式 --- */
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-main: #c9d1d9;
+            --text-sub: #8b949e;
+            --accent: #58a6ff;
+            --border: #30363d;
+            --code-bg: #21262d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+        }
+
+        /* --- 排版与标题 --- */
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #fff;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: var(--accent);
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        blockquote {
+            background: #1a202a;
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            margin: 20px 0;
+            color: var(--text-sub);
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border);
+            margin: 30px 0;
+        }
+
+        p, li {
+            margin-bottom: 10px;
+        }
+
+        /* --- 列表与代码块 --- */
+        ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        code {
+            background: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+            font-size: 0.9em;
+            color: #ff7b72;
+        }
+
+        /* --- 折叠面板 (Details) --- */
+        details {
+            background: var(--code-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 12px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        details summary {
+            font-weight: bold;
+            cursor: pointer;
+            color: var(--accent);
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details summary::before {
+            content: '▶';
+            margin-right: 8px;
+            transition: transform 0.2s;
+            font-size: 0.8em;
+        }
+
+        details[open] summary::before {
+            transform: rotate(90deg);
+        }
+
+        details[open] {
+            border-color: var(--accent);
+        }
+
+        /* --- 表格样式 --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            color: var(--text-sub);
+            font-weight: normal;
+            width: 30%;
+        }
+
+        /* --- 标签与底部 --- */
+        .status {
+            display: inline-block;
+            background: #1f6feb;
+            color: #fff;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 12px;
+            margin-left: 10px;
+            font-weight: normal;
+            vertical-align: middle;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-sub);
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        /* --- 响应式优化 --- */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 20px; }
+            h1 { font-size: 1.6rem; }
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            th { 
+                padding-bottom: 5px; 
+                border-bottom: none;
+            }
+            td { 
+                padding-top: 0; 
+                padding-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>屿缘尽 👋</h1>
+    
+    <blockquote>
+        一名热爱 Lua 与数码领域的开发者。
+    </blockquote>
+
+    <hr>
+
+    <h2>🛠️ 技术栈与关注领域</h2>
+    <ul>
+        <li><strong>核心语言</strong>：Lua</li>
+        <li><strong>研究方向</strong>：Android软件开发、数码产品折腾</li>
+    </ul>
+
+    <hr>
+
+    <h2>💻 个人项目 / 作品</h2>
+    <p>目前主要精力投入在以下两个独立项目中，均处于积极开发阶段：</p>
+
+    <h3>1. 复杂 (Lua VM) <span class="status">🚧 持续开发中</span></h3>
+    <p>一个深度定制的 Lua 虚拟机环境。主混淆逻辑由 VM obf 提供底层保障，并自主研发了独特的 <strong>“Cx” 字符串加密算法</strong>，旨在提供高强度的代码保护与运行环境隔离。</p>
+
+    <details>
+        <summary>👉 展开查看目前已有的核心混淆逻辑</summary>
+        <ul>
+            <li>VM执行器</li>
+            <li>标识符混淆</li>
+            <li>控制流平坦化</li>
+            <li>注入虚假代码</li>
+            <li>MBA混淆 (Mixed-Boolean Arithmetic)</li>
+            <li>Cx字符串加密</li>
+        </ul>
+    </details>
+
+    <h3>2. 白细胞 (Lua 杀软) <span class="status">🚧 持续开发中</span></h3>
+    <p>一款尝试打破 Android 环境限制的实时防护引擎。在系统权限受限的情况下，努力实现文件与安装行为的实时监控。</p>
+    <ul>
+        <li>核心扫描器集成启发式与静态扫描等常规算法。</li>
+        <li><strong>核心亮点</strong>：引入<strong>双自学习系统</strong>，致力于动态适应并拦截未知威胁。</li>
+    </ul>
+
+    <details>
+        <summary>👉 展开查看目前已有的防护与扫描功能</summary>
+        <p><strong>🔍 核心扫描器：</strong></p>
+        <ul>
+            <li>哈希值检测</li>
+            <li>敏感文本/代码检测</li>
+            <li>各类文件特殊检测</li>
+            <li>权限检测</li>
+            <li>启发式分析</li>
+            <li>AI模型评估</li>
+        </ul>
+        <p><strong>⚡ 实时防护引擎：</strong></p>
+        <ul>
+            <li>文件监测</li>
+            <li>安装监测</li>
+            <li>高危权限检测</li>
+        </ul>
+    </details>
+
+    <hr>
+
+    <h2>📬 交流与联系</h2>
+    <p>欢迎交流 Lua 技术、Android 安全或数码产品心得。</p>
+    
+    <table>
+        <tr>
+            <th>📧 邮箱</th>
+            <td><code>industrial.mosquito.yclq@letterhaven.net</code></td>
+        </tr>
+        <tr>
+            <th>🐧 交流群</th>
+            <td><code>785474606</code></td>
+        </tr>
+    </table>
+
+    <footer>
+        Keep coding, keep exploring.
+    </footer>
+</div>
+
+</body>
+</html>
