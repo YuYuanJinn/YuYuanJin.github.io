@@ -1,2 +1,2 @@
-# YuYuanJin.github.io
-dlog
+# YuYuanJinn.github.io
+This is my blog.
