@@ -170,6 +170,10 @@
             vertical-align: middle;
         }
 
+        .status.stable {
+            background: #238636;
+        }
+
         footer {
             text-align: center;
             margin-top: 40px;
@@ -202,7 +206,7 @@
 
 <div class="container">
     <h1>屿缘尽 👋</h1>
-    
+
     <blockquote>
         一名热爱 Lua 与数码领域的开发者。
     </blockquote>
@@ -218,10 +222,10 @@
     <hr>
 
     <h2>💻 个人项目 / 作品</h2>
-    <p>目前主要精力投入在以下两个独立项目中，均处于积极开发阶段：</p>
+    <p>目前主要精力投入在以下独立项目中：</p>
 
     <h3>1. 复杂 (Lua VM) <span class="status">🚧 持续开发中</span></h3>
-    <p>一个深度定制的 Lua 虚拟机环境。主混淆逻辑由 VM obf 提供底层保障，并自主研发了独特的 <strong>“Cx” 字符串加密算法</strong>，旨在提供高强度的代码保护与运行环境隔离。</p>
+    <p>一个深度定制的 Lua 虚拟机环境。主混淆逻辑由 VM obf 提供底层保障，并自主研发了独特的 <strong>"Cx" 字符串加密算法</strong>，旨在提供高强度的代码保护与运行环境隔离。</p>
 
     <details>
         <summary>👉 展开查看目前已有的核心混淆逻辑</summary>
@@ -251,7 +255,7 @@
             <li>各类文件特殊检测</li>
             <li>权限检测</li>
             <li>启发式分析</li>
-            <li>AI模型评估</li>
+            <li>机器模型评估</li>
         </ul>
         <p><strong>⚡ 实时防护引擎：</strong></p>
         <ul>
@@ -261,11 +265,43 @@
         </ul>
     </details>
 
+    <h3>3. LuaMemory (动态内存模块) <span class="status stable">✅ 已开源</span></h3>
+    <p>一个为 <strong>Android (luajava)</strong> 环境打造的 <strong>Lua 5.5</strong> 动态内存管理模块。采用 <strong>Handler + 协程</strong> 替代真实 Java 线程，避免线程资源耗尽，提供自动/手动双模式，集成智能 GC 调度、内存泄漏检测、Java 堆清理与自适应参数调节。</p>
+
+    <details>
+        <summary>👉 展开查看核心特性与技术细节</summary>
+        <p><strong>🧠 智能 GC 调度：</strong></p>
+        <ul>
+            <li>启动时分代 GC (Generational GC)</li>
+            <li>增量 GC 自适应 pause / stepmul</li>
+            <li>压力阀值触发紧急全量 GC</li>
+        </ul>
+        <p><strong>🚨 内存泄漏检测：</strong></p>
+        <ul>
+            <li>10 次采样环形历史记录</li>
+            <li>趋势分析自动报警</li>
+            <li>冷却期智能控制</li>
+        </ul>
+        <p><strong>⚡ 性能优化：</strong></p>
+        <ul>
+            <li>Handler + 协程架构（无真实线程）</li>
+            <li>函数局部化缓存，减少全局查找</li>
+            <li>Java 侧清理：luajava.clear() + Runtime.gc()</li>
+        </ul>
+        <p><strong>📚 使用示例：</strong></p>
+        <p><code>local Memory = require "Memory"</code></p>
+        <p><code>Memory.start({alert=2000, pause=true, stepmul=true, interval=1500})</code></p>
+        <p style="margin-top: 10px;">
+    <strong>🔗 仓库直达：</strong>
+    <a href="https://github.com/YuYuanJinn/LuaMemory" style="color: var(--accent); text-decoration: none;" target="_blank">github.com/YuYuanJinn/LuaMemory ↗</a>
+</p>
+    </details>
+
     <hr>
 
     <h2>📬 交流与联系</h2>
     <p>欢迎交流 Lua 技术、Android 安全或数码产品心得。</p>
-    
+
     <table>
         <tr>
             <th>📧 邮箱</th>
